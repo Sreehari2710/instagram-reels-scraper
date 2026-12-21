@@ -55,7 +55,7 @@ class ApifyScraper {
                 "usernames": links,
                 "maxReelsPerProfile": 1,
                 "sortBy": "newest",
-                "includeSavesAndShares": true,
+                "includeInsights": true,
                 "skipPinned": true,
                 "onlyNew": false
             };
@@ -237,7 +237,7 @@ class ApifyScraper {
                 "usernames": apifyUsernames,
                 "maxReelsPerProfile": 10,
                 "sortBy": "newest",
-                "includeSavesAndShares": false,
+                "includeInsights": false,
                 "skipPinned": true,
                 "onlyNew": false
             };
@@ -338,7 +338,7 @@ class ApifyScraper {
                     "usernames": apifyUsernames,
                     "maxReelsPerProfile": 10,
                     "sortBy": "newest",
-                    "includeSavesAndShares": false,
+                    "includeInsights": false,
                     "skipPinned": true,
                     "onlyNew": false
                 };
